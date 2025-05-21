@@ -26,7 +26,7 @@ Once launched, the widget displays:
 <table>
   <tr>
     <td>
-      <img src="client/src/Static/settings.png" alt="Settings Button" width="30"/>
+      <img src="https://github.com/NamLe05/Focus-Husky/raw/main/client/src/Static/settings.png" alt="Settings Button" width="30"/>
     </td>
     <td>
       <p><strong>Settings:</strong> Navigates to the application dashboard where you can restart your Pomodoro timer.<br>
@@ -34,7 +34,7 @@ Once launched, the widget displays:
     </td>
   </tr>
   <td>
-      <img src=client/src/Static/calendar.png alt="Calendar Button" width="30"/>
+      <img src="https://github.com/NamLe05/Focus-Husky/raw/main/client/src/Static/calendar.png" alt="Calendar Button" width="30"/>
     </td>
     <td>
       <p><strong>Calendar:</strong> Navigates to the application dashboard where you can restart your Pomodoro timer.<br>
@@ -42,7 +42,7 @@ Once launched, the widget displays:
     </td>
   <tr>
     <td>
-      <img src=client/src/Static/notes.png alt="Tasks Button" width="30"/>
+      <img src="https://github.com/NamLe05/Focus-Husky/raw/main/client/src/Static/notes.png" alt="Tasks Button" width="30"/>
     </td>
     <td>
       <p><strong>Tasks:</strong> Navigates to the application dashboard where you can restart your Pomodoro timer.<br>
