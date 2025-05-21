@@ -50,7 +50,7 @@ npm run test
 ```
 
 ## How To Add New Tests
-### Test Structure:
+### Test Structure
 
 Tests are located in each feature's `tests/` directory. Each major component (model, controller) has its own test file.
 
@@ -68,14 +68,14 @@ When adding new tests, follow these guidelines:
 4. Write descriptive test names using `it` blocks
 5. Use mocks and spies for external dependencies
 
-### Testing Guidelines:
+### Testing Guidelines
 
 - Test one concept per test case
 - Use `beforeEach`/`afterEach` for setup and teardown
 - Mock external dependencies using `vi.mock`/`vi.fn`
 - Utilize clear box and black box testing heuristics
 
-### Example Test Structure:
+### Example Test Structure
 
 ```typescript
 import { describe, it, expect, beforeEach, vi, afterEach } from 'vitest';
