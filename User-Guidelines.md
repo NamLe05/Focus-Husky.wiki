@@ -4,7 +4,7 @@ Focus Husky is a desktop productivity app designed to help users stay focused an
 The application includes the following navigation pages:
 
 ## Features
-### 📊 Dashboard: 
+### 📊 Dashboard
 The main home page where you can view:
 
 - A percentage of your weekly activity level
