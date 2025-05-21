@@ -1,5 +1,3 @@
-# Developer Guidelines
-
 ## How To Obtain The Source Code
 
 All source code are located under the directory: client/src/
