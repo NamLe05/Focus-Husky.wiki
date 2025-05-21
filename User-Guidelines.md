@@ -1,9 +1,9 @@
-## What is Focus Husky
+## What is Focus Husky?
 Focus Husky is a desktop productivity app designed to help users stay focused and motivated using a gamified Pomodoro system. The app includes a Pomodoro timer, virtual pet, task tracker, and a virtual pet marketplace. As users complete focus sessions, they earn stars that can be used to unlock and customize animated pets and accessories.
 
 The application includes the following navigation pages:
 
-## Features: 
+## Features
 ### 📊 Dashboard: 
 The main home page where you can view:
 
@@ -52,7 +52,7 @@ Once launched, the widget displays:
 </table>
 
 ---
-### 🐶 My Pet:
+### 🐶 My Pet
 On the pet navigation page, you can see your pet's current statistics, including:
 
 - **Mood**
@@ -73,7 +73,7 @@ Additionally, there is a **Productivity Actions** category to complete a timer, 
 
 ---
 
-### ✅ My Tasks:
+### ✅ My Tasks
 On the tasks navigation page, you can sync your tasks with Canvas by entering your personal token.  
 *( ⚠️Currently only for testing; integration with Google Calendar is in progress.)*
 
@@ -90,7 +90,7 @@ Additionally, there is an **Activity** tab available.
 
 ---
 
-### 🛒 Marketplace:
+### 🛒 Marketplace
 
 The marketplace allows you to customize your experience by spending stars on pets, accessories, timers, sounds, and task templates.
 
